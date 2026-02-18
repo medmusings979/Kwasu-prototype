@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{ 
+    background: #fff;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    align-items: center;
+}
+.btn button, .log-btn {
+    padding: 15px 38px;
+    border-radius: 50px;
+    outline: none;
+    background: green;
+    color: #fff;
+    border: none;
+    text-transform: uppercase;
+}
+.log-btn {
+    display: inline-block !important;
+    margin-top: 20px;
+    text-decoration: none;
+}
+.background {
+    background: url(../img/download.jfif);
+    background-size: cover;
+    background-position: center;
+    height: 70dvh;
+}
+.row {
+    margin: 50px;
+}
+.row h1 {
+    font-size: 50px;
+    color: #fff;
+}
+.txt-div {
+    margin-top: 30px;
+    background: #00ff00;
+    background: linear-gradient(0deg, rgba(0,255,0,0.67) 0%, rgba(255, 186,59,1) 100%);
+    opacity: 70%;
+    width: 680px;
+    padding: 20px;
+}
+.txt-div p {
+    font-size: 22px;
+}
